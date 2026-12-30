@@ -1,0 +1,64 @@
+/* One block per theme. To add a theme, copy a block and list it in themes.js. */
+
+:root {
+  --ui: system-ui, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --radius: 6px;
+  --glow: none;
+}
+
+[data-theme='one-dark'] {
+  color-scheme: dark;
+  --bg: #282c34; --bg-bar: #21252b; --bg-pop: #353a42; --line: #3a3f4b;
+  --text: #d7dae0; --muted: #9aa2b1; --accent: #98c379; --on-accent: #1b1f24; --red: #f08a92;
+  --active-line: #6699ff0b; --selection: #3e4451; --cursor: #528bff;
+  --code: #abb2bf; --comment: #7d8799; --keyword: #c678dd; --name: #e06c75; --function: #61afef;
+  --type: #e5c07b; --string: #98c379; --constant: #d19a66; --operator: #56b6c2;
+}
+
+[data-theme='terminal'] {
+  color-scheme: dark;
+  --ui: var(--mono); --radius: 0; --glow: 0 0 6px #33ff6680;
+  --bg: #050805; --bg-bar: #0a100a; --bg-pop: #0f1a10; --line: #1f4a2a;
+  --text: #4dff7c; --muted: #2fae54; --accent: #4dff7c; --on-accent: #041006; --red: #ff6b5e;
+  --active-line: #33ff6612; --selection: #17502a; --cursor: #4dff7c;
+  --code: #4dff7c; --comment: #2b9a4b; --keyword: #c8ffd6; --name: #4dff7c; --function: #a2ff5c;
+  --type: #d9ff66; --string: #ffc94d; --constant: #ffc94d; --operator: #2fce62;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0d0d0f; --bg-bar: #151518; --bg-pop: #202024; --line: #2b2b31;
+  --text: #ededf0; --muted: #9c9ca6; --accent: #ededf0; --on-accent: #0d0d0f; --red: #ff7b80;
+  --active-line: #ffffff0a; --selection: #33405c; --cursor: #ffffff;
+  --code: #d8d8de; --comment: #7f7f8a; --keyword: #ff8f9a; --name: #e6e6ea; --function: #c9a6ff;
+  --type: #ffb870; --string: #9fd0ff; --constant: #7ab8ff; --operator: #ff8f9a;
+}
+
+[data-theme='cyber'] {
+  color-scheme: dark;
+  --radius: 2px; --glow: 0 0 8px #00f0ff80;
+  --bg: #0b0620; --bg-bar: #140b33; --bg-pop: #21124d; --line: #46278a;
+  --text: #e6e1ff; --muted: #a596dc; --accent: #00f0ff; --on-accent: #0b0620; --red: #ff5f8f;
+  --active-line: #ff2fd612; --selection: #4a1f8f; --cursor: #fcee0a;
+  --code: #dcd5ff; --comment: #8a7bc4; --keyword: #ff4fd8; --name: #e6e1ff; --function: #00f0ff;
+  --type: #fcee0a; --string: #5dffa9; --constant: #ff9d5c; --operator: #ff4fd8;
+}
+
+[data-theme='fall'] {
+  color-scheme: dark;
+  --bg: #2a1c16; --bg-bar: #211510; --bg-pop: #3b2820; --line: #523a2e;
+  --text: #f3e3cf; --muted: #c0a088; --accent: #e8893a; --on-accent: #21120a; --red: #ff8d75;
+  --active-line: #ffb45a0f; --selection: #5e3d27; --cursor: #f2b84b;
+  --code: #ead7c0; --comment: #a08470; --keyword: #ee7f4b; --name: #f0d3b0; --function: #f2b84b;
+  --type: #e5a3a0; --string: #b5bd68; --constant: #e8a35c; --operator: #d99a7c;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #ffffff; --bg-bar: #f4f5f7; --bg-pop: #ffffff; --line: #d5d8de;
+  --text: #1f2329; --muted: #5d6572; --accent: #1f7a43; --on-accent: #ffffff; --red: #c0282f;
+  --active-line: #0000000a; --selection: #cfe0fb; --cursor: #1f2329;
+  --code: #2b3038; --comment: #6a7280; --keyword: #9426b5; --name: #b3303a; --function: #1a5fc4;
+  --type: #8a5a00; --string: #2b7a2b; --constant: #a34a00; --operator: #0b7285;
+}
