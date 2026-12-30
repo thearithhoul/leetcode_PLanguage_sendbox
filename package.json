@@ -20,6 +20,7 @@
     "@codemirror/state": "^6.7.6",
     "@codemirror/view": "^6.44.5",
     "@lezer/highlight": "^1.2.5",
+    "@vercel/analytics": "^2.0.1",
     "codemirror": "^6.0.2",
     "pyodide": "^314.0.8",
     "vue": "^3.5.48"
