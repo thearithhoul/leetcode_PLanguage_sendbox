@@ -2,16 +2,35 @@
 
 Write Python 3 on the left and see the output on the right. Made for LeetCode practice.
 
+**Try it live: https://leetcode-p-language-sendbox.vercel.app/**
+
+## Features
+
+- **Runs in your browser:** Python runs with [Pyodide](https://pyodide.org), so there is nothing to install and no backend.
+- **Finds mistakes as you type:** errors are underlined using [Ruff](https://docs.astral.sh/ruff). Hover to see why.
+- **Suggests names:** Python keywords, built-ins and your own names appear as you type.
+- **Estimates Big O:** each successful run shows the estimated time and space, with the reason. It can be wrong on unusual code.
+- **Stops infinite loops:** press Stop and the page keeps working.
+- **Six themes:** One Dark, Terminal, Dark, Cyber, Fall and Light.
+- **Remembers your work:** your code and theme are saved in your browser.
+
+Press ⌘/Ctrl + Enter to run. `input()` and pip packages are not supported.
+
+## Run it locally
+
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:5173. Press ⌘/Ctrl + Enter to run, or Stop to end an infinite loop.
+Then open http://localhost:5173.
 
-Python runs inside the browser with [Pyodide](https://pyodide.org), so there is no backend.
-The editor underlines mistakes as you type, using [Ruff](https://docs.astral.sh/ruff). Hover to see why.
-After each run, a card estimates the time and space Big O from patterns in the code
-([public/complexity.py](public/complexity.py)). Check it with `python3 tests/test_complexity.py`.
-Pick a theme from the menu above the output. Themes live in [src/themes.css](src/themes.css).
-Your code and theme are saved in the browser. `input()` and pip packages are not supported.
+To test the Big O estimator:
+
+```bash
+python3 tests/test_complexity.py
+```
+
+## Deployment
+
+Every push to `main` is tested and deployed to Vercel by [GitHub Actions](.github/workflows/deploy.yml).
