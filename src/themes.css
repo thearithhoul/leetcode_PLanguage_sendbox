@@ -5,6 +5,7 @@
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --radius: 6px;
   --glow: none;
+  --keyword-weight: normal;
 }
 
 [data-theme='one-dark'] {
@@ -28,10 +29,30 @@
   --type: #fce94f; --string: #8ae234; --constant: #fcaf3e; --operator: #34e2e2;
 }
 
-[data-theme='terminal'] pre.output::before {
+[data-theme='terminal'] pre.output::before,
+[data-theme='console'] pre.output::before {
   content: 'user@sandbox:~$ python3 main.py';
   display: block;
   color: var(--accent);
+}
+
+/* Black and white, like the `top` command. */
+[data-theme='console'] {
+  color-scheme: dark;
+  --mono: 'Ubuntu Mono', 'DejaVu Sans Mono', ui-monospace, Menlo, Consolas, monospace;
+  --ui: var(--mono); --radius: 0; --keyword-weight: bold;
+  --bg: #000000; --bg-bar: #000000; --bg-pop: #1c1c1c; --line: #8a8a8a;
+  --text: #ffffff; --muted: #b8b8b8; --accent: #ffffff; --on-accent: #000000; --red: #ff6b6b;
+  --active-line: #ffffff1a; --selection: #4d4d4d; --cursor: #ffffff;
+  --code: #e6e6e6; --comment: #8f8f8f; --keyword: #ffffff; --name: #e6e6e6; --function: #ffffff;
+  --type: #ffffff; --string: #bdbdbd; --constant: #ffffff; --operator: #e6e6e6;
+}
+
+/* The solid white header row. */
+[data-theme='console'] .bar {
+  color-scheme: light;
+  --bg-bar: #ffffff; --text: #000000; --muted: #4a4a4a; --accent: #000000; --on-accent: #ffffff; --red: #b00020;
+  color: var(--text);
 }
 
 [data-theme='dark'] {

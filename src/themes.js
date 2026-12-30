@@ -6,6 +6,7 @@ const STORAGE_KEY = 'python-sandbox-theme'
 export const themes = [
   { id: 'one-dark', label: 'One Dark' },
   { id: 'terminal', label: 'Terminal' },
+  { id: 'console', label: 'Console' },
   { id: 'dark', label: 'Dark' },
   { id: 'cyber', label: 'Cyber' },
   { id: 'fall', label: 'Fall' },

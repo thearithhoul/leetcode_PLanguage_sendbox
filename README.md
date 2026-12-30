@@ -11,7 +11,7 @@ Write Python 3 on the left and see the output on the right. Made for LeetCode pr
 - **Suggests names:** Python keywords, built-ins and your own names appear as you type.
 - **Estimates Big O:** each successful run shows the estimated time and space, with the reason. It can be wrong on unusual code.
 - **Stops infinite loops:** press Stop and the page keeps working.
-- **Six themes:** One Dark, Terminal, Dark, Cyber, Fall and Light.
+- **Seven themes:** One Dark, Terminal, Console, Dark, Cyber, Fall and Light.
 - **Remembers your work:** your code and theme are saved in your browser.
 
 Press ⌘/Ctrl + Enter to run. `input()` and pip packages are not supported.

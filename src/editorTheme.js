@@ -30,7 +30,7 @@ const look = EditorView.theme(
 const highlight = HighlightStyle.define([
   { tag: [t.name, t.propertyName], color: 'var(--name)' },
   { tag: [t.definition(t.name), t.separator, t.punctuation, t.bracket], color: 'var(--code)' },
-  { tag: [t.keyword, t.controlKeyword, t.definitionKeyword, t.moduleKeyword], color: 'var(--keyword)' },
+  { tag: [t.keyword, t.controlKeyword, t.definitionKeyword, t.moduleKeyword], color: 'var(--keyword)', fontWeight: 'var(--keyword-weight)' },
   { tag: [t.function(t.variableName), t.function(t.propertyName), t.function(t.definition(t.variableName))], color: 'var(--function)' },
   { tag: [t.typeName, t.className, t.definition(t.className), t.number, t.self, t.meta], color: 'var(--type)' },
   { tag: [t.operator, t.operatorKeyword, t.escape], color: 'var(--operator)' },
