@@ -16,14 +16,22 @@
   --type: #e5c07b; --string: #98c379; --constant: #d19a66; --operator: #56b6c2;
 }
 
+/* Ubuntu terminal colours. */
 [data-theme='terminal'] {
   color-scheme: dark;
-  --ui: var(--mono); --radius: 0; --glow: 0 0 6px #33ff6680;
-  --bg: #050805; --bg-bar: #0a100a; --bg-pop: #0f1a10; --line: #1f4a2a;
-  --text: #4dff7c; --muted: #2fae54; --accent: #4dff7c; --on-accent: #041006; --red: #ff6b5e;
-  --active-line: #33ff6612; --selection: #17502a; --cursor: #4dff7c;
-  --code: #4dff7c; --comment: #2b9a4b; --keyword: #c8ffd6; --name: #4dff7c; --function: #a2ff5c;
-  --type: #d9ff66; --string: #ffc94d; --constant: #ffc94d; --operator: #2fce62;
+  --mono: 'Ubuntu Mono', 'DejaVu Sans Mono', ui-monospace, Menlo, Consolas, monospace;
+  --ui: var(--mono); --radius: 4px;
+  --bg: #300a24; --bg-bar: #2b2929; --bg-pop: #3d3b3b; --line: #57464f;
+  --text: #eeeeec; --muted: #b5a9b0; --accent: #8ae234; --on-accent: #1a2408; --red: #ff7b72;
+  --active-line: #ffffff0d; --selection: #6b3a5c; --cursor: #eeeeec;
+  --code: #eeeeec; --comment: #a3929c; --keyword: #d9a3d3; --name: #eeeeec; --function: #8ab4e8;
+  --type: #fce94f; --string: #8ae234; --constant: #fcaf3e; --operator: #34e2e2;
+}
+
+[data-theme='terminal'] pre.output::before {
+  content: 'user@sandbox:~$ python3 main.py';
+  display: block;
+  color: var(--accent);
 }
 
 [data-theme='dark'] {
