@@ -3,3 +3,4 @@ dist
 public/pyodide
 .DS_Store
 *.local
+.vercel
